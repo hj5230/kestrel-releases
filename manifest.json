@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0-beta.16",
+  "date": "2026-11-28T18:51:45.139Z",
+  "notes": "- fix(chat): show nothing for a stopped turn\n- feat(sidebar): sort sessions independently of grouping\n- fix(chat): show one compact stop marker without an empty reply\n- feat(chat): preserve attachments on edit and expose follow-up sends\n- fix(chat): float the jump button above the composer\n- feat(composer): edit markdown in a single CodeMirror view\n- fix(agent): retain undelivered messages when a run stops\n- feat(sessions): number new forks under their parent title\n- refactor: rename the bundle identifier to site.hj5230.kestrel\n- feat(tauri): copy the data folder to the new bundle identifier on first start\n- docs: describe the log, its retention and how to add records\n- feat(log): front-end logger, error capture and a log viewer in Settings\n- feat(log): sidecar logger and log calls across the agent, network and background work\n- feat(log): one Rust log writer with rotation and tiered retention\n- docs: describe how the composer is built and what keeps it in line\n- feat(composer): continue lists and quotes on a newline and indent them with Tab\n- fix(composer): draw the highlighted copy one block per line so the caret stays on its text",
+  "mac": {
+    "name": "Kestrel-0.1.0-beta.16-macOS.zip",
+    "size": 31253612,
+    "sha256": "a33164a9209a136fedb1ddb418c4060ad500ab20edafe378515eb00c56b710bc",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.1.0-beta.16-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "a7322e2586e3745abdc140a1135d2f486947cad431ac140e673bfb488e172e3d"
+      },
+      {
+        "path": "mac/Kestrel-0.1.0-beta.16-macOS.zip.001",
+        "size": 15524972,
+        "sha256": "9f604e327d7591ed4ebedf90bee61bb726a1fbd1c5305a135952d3753b2e4ac6"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.1.0-beta.16.ipa",
+    "size": 4751669,
+    "sha256": "39aafb8a16bcc88fb05583a81702838333a24671627b3b69683c2ff4aab87539",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.1.0-beta.16.ipa.000",
+        "size": 4751669,
+        "sha256": "39aafb8a16bcc88fb05583a81702838333a24671627b3b69683c2ff4aab87539"
+      }
+    ],
+    "build": 16
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.1.0-beta.16"
+}
