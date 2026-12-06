@@ -1,0 +1,41 @@
+{
+  "version": "0.2.1",
+  "date": "2026-12-06T10:17:47.955Z",
+  "notes": "## Fixes\n- Models whose modalities list image input (such as DeepSeek Flash) accept images again. The image button followed a separate vision flag that could disagree with the modalities; it now follows them.",
+  "mac": {
+    "name": "Kestrel-0.2.1-macOS.zip",
+    "size": 32170187,
+    "sha256": "3fc9da792cea8dd9fe27bf84aba3e13df3ff1a3775f6f5d979477a2e280267c0",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.2.1-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "f9a0653af32c6dacf36b80bff0fed15ed4682f153ea175cc04b41e4804f6d3d0"
+      },
+      {
+        "path": "mac/Kestrel-0.2.1-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "d31c741ec58d30df5dc120c71e4b23d0c85e2852a59b210e26d1b6f6cecbff81"
+      },
+      {
+        "path": "mac/Kestrel-0.2.1-macOS.zip.002",
+        "size": 712907,
+        "sha256": "01445bfb7b3af9907121a4597389494047bc9ef78c42cec13b386bfef25bd98a"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.2.1.ipa",
+    "size": 5440149,
+    "sha256": "adb2a90460d801622c7b02f47c976200fc23735a3dd79873ad95e01642fb90ed",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.2.1.ipa.000",
+        "size": 5440149,
+        "sha256": "adb2a90460d801622c7b02f47c976200fc23735a3dd79873ad95e01642fb90ed"
+      }
+    ],
+    "build": 20
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.2.1"
+}
