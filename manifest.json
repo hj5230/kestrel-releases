@@ -1,0 +1,41 @@
+{
+  "version": "0.2.2",
+  "date": "2026-12-06T11:57:58.296Z",
+  "notes": "## Install\nNew to Kestrel? Download **Kestrel-0.2.2-macOS.dmg**, open it and drag Kestrel onto Applications. The app is not notarized, so the first time, right-click Kestrel in Applications and choose **Open** (or allow it in System Settings → Privacy & Security). Updates after that arrive inside the app.\n\n## Chat\n- Sending a message moves it to the top of the view, and the reply grows below it without the page jumping a line at a time. A ↓ button appears once the reply runs past the bottom.\n- Streamed text fades in as a soft gradient at its end, and fast replies arrive a clause at a time.\n- Links in replies open on a double click (or from the icon after them), so a stray click while reading no longer leaves the app.\n\n## Interface\n- Spinners turn about their centre at every size and zoom.\n- Every menu has the same padding, and check marks sit on the right, centred on the row.\n- The working folder setting is a plain select, like the others.",
+  "mac": {
+    "name": "Kestrel-0.2.2-macOS.zip",
+    "size": 32170300,
+    "sha256": "2adcd0be17d812b1669a319a6b65d9c8cff48e42e940d67be95132fead539baa",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.2.2-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "6ea2052393c58ff3632bacb8b68c06af987298751702fcef60d95091bffd910d"
+      },
+      {
+        "path": "mac/Kestrel-0.2.2-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "99911a965a6abea8be73e300a02226a518f07b065fe84078405fb42e2a997e5a"
+      },
+      {
+        "path": "mac/Kestrel-0.2.2-macOS.zip.002",
+        "size": 713020,
+        "sha256": "7140058c95103601d3223e36375d091ea10983661c1fd82e71d41e9ceeb611ea"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.2.2.ipa",
+    "size": 5440676,
+    "sha256": "19c4556e521da5765b0daa44f1c11c93f4c274d2cc65e7ff2b71f5c675623fda",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.2.2.ipa.000",
+        "size": 5440676,
+        "sha256": "19c4556e521da5765b0daa44f1c11c93f4c274d2cc65e7ff2b71f5c675623fda"
+      }
+    ],
+    "build": 21
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.2.2"
+}
