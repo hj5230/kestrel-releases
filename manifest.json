@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-06T10:08:59.428Z",
+  "notes": "First stable release of 0.2.\n\n## Chat\n- The transcript is restyled: steps, reasoning, plans, sources, errors and checkpoints read as one quiet trace, with only failures in red.\n- Streamed replies appear at a steady pace.\n- Links open from an icon, with a menu on right click.\n\n## Models\n- Each model shows its context window and what it reads and writes (text, image, file, audio, video) as icons, in the picker and in Settings.\n- The model dialog sets input and output modalities with multi-select toggles.\n- The provider card is simpler: one switch column at the right, \"Add models\" at the end of the list.\n\n## Settings\n- Sections are regrouped, with new Appearance and Shortcuts pages.\n- Settings live in a JSON file the app watches; API keys stay out of it.\n- Every dropdown in Settings uses one bordered style, and the ⓘ explanations stay open while hovered.\n\n## Interface\n- Google Sans Flex and Google Sans Code, with text centred vertically in buttons and rows.\n- Folder names instead of full paths, animated sidebar groups, a quieter model picker.\n\n## Under the hood\n- The desktop app talks to the agent over a private Unix socket.\n- Every model call goes through one inference boundary; tool sets are profiles per session kind.\n- UI actions are registered events, and `npm run check` enforces the architecture boundaries.",
+  "mac": {
+    "name": "Kestrel-0.2.0-macOS.zip",
+    "size": 32169536,
+    "sha256": "47055348c2c1dcdd176c3cb83cb6fae4c178bbc6fc658a280d3343ef6efd8333",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.2.0-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "54bd573d40409f0f2ffcc9ddd2ff5b92059927e7ee8daa1d844015b5b06b91af"
+      },
+      {
+        "path": "mac/Kestrel-0.2.0-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "4ea4145ce6b49f22901fbe22e5ff56e5604605ccca05750710542664b742a11a"
+      },
+      {
+        "path": "mac/Kestrel-0.2.0-macOS.zip.002",
+        "size": 712256,
+        "sha256": "3ce8a91ef20ae0809e0c991c27402db662ac2b1f456846a5eb4c6343f7856303"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.2.0.ipa",
+    "size": 5440113,
+    "sha256": "946277021103c9754fc278ac65fc952964d8d15db253929ec25317e83910cc32",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.2.0.ipa.000",
+        "size": 5440113,
+        "sha256": "946277021103c9754fc278ac65fc952964d8d15db253929ec25317e83910cc32"
+      }
+    ],
+    "build": 19
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.2.0"
+}
