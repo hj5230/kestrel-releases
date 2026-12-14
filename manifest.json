@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.1",
+  "date": "2026-12-14T06:50:07.871Z",
+  "notes": "- feat(agents): gate subagent task tool behind opt-in Beta setting\n- feat(visual): add opt-in Beta render_visual tool with offline Tailwind, ECharts, and Mermaid\n- feat(web): add opt-in Beta rich web media with inline images and Sources bar\n- fix(providers): broadcast models_updated on provider and model mutations\n- fix(chat): send Continue on retry instead of rewinding mid-turn trace\n- fix(chat): keep edit diffs collapsed outside verbose view and drop trace ellipses\n- feat(settings): add persistent desktop button to open settings.json in header\n- feat(chat): add text selection toolbar with Quote and Copy actions\n- feat(chat): improve composer IME, expand mode, markdown toolbar, and mobile typography\n- feat(mobile): add event-seq resume, cold-start cache, and silent reconnect reconciliation\n- build: support configurable VITE_BASE subpath for container hosting",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.1-macOS.zip",
+    "size": 33992034,
+    "sha256": "70a5fa90c76e5a1e9fc3d4ac29e0d10fcd39d5dcc1d5063ac7668430a33330f8",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.1-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "63429049d1f69fa2ae871b48f9b86f3eea61345a1de92b8c047305668492c6e6"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.1-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "1b2ab988a130e5d36b7f8ee16ca50c547977c957dcaefde4b87c14e108152573"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.1-macOS.zip.002",
+        "size": 2534754,
+        "sha256": "dd38a76de1835735cdde4ec4a1457e58f2c68cb02afe1edea0c3a4c8163995ed"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.1.ipa",
+    "size": 7244061,
+    "sha256": "6cf500a04f661d594e0a7c29ad3770c152c9e8e6f97ce56160f8b888f393fa28",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.1.ipa.000",
+        "size": 7244061,
+        "sha256": "6cf500a04f661d594e0a7c29ad3770c152c9e8e6f97ce56160f8b888f393fa28"
+      }
+    ],
+    "build": 22
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.1"
+}
