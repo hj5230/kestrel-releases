@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.2",
+  "date": "2026-12-15T18:36:51.611Z",
+  "notes": "- fix(mobile): debounce wake reconnects, add ChatView retry recovery, and slim remote tool images\n- feat(queue): add interject/interrupt actions, auto-send on stop, and undoable draft restore\n- feat(bash): support parallel bash execution with configurable concurrency limit\n- feat(browser): add opt-in Beta CDP browser automation tools\n- feat(config): unify settings.json as single source of truth and enable rich web media by default\n- feat(composer): tighten right gutter, top-pin expand button, and preview pending images\n- fix(chat): align inline spinners, remove trace hover lag, and show meta on unfinished turns",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.2-macOS.zip",
+    "size": 34006785,
+    "sha256": "cb0160441eb69f93d4b1e93b57f1a844fd15b4be0eee9994d318f242c9835af0",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.2-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "faaf722dde8f728706e7266e0976ecc90aa12fbf4220d21aba1a1158940158a9"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.2-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "cb18b9dd749891490f1b78b9be48ba436378140d5354c7180fd6ed18b617dbf4"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.2-macOS.zip.002",
+        "size": 2549505,
+        "sha256": "d328e8d19dc7949162136080b2c4e6ffba7236afaade8ed0969e25590352d34b"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.2.ipa",
+    "size": 7245669,
+    "sha256": "3100ea9e2cc6f76ce18969b875517bc710148bd40e5193388068cba8b0c9eb4d",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.2.ipa.000",
+        "size": 7245669,
+        "sha256": "3100ea9e2cc6f76ce18969b875517bc710148bd40e5193388068cba8b0c9eb4d"
+      }
+    ],
+    "build": 23
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.2"
+}
