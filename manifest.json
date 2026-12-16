@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.4",
+  "date": "2026-12-16T17:23:36.522Z",
+  "notes": "- feat(memory): add human titles, canonical kind directories, collapsed UI, and drop telemetry card\n- feat(schedule): add unified custom Schedule inbox, unattended runner, and schedule tool\n- fix(ui): wrap Markdown tables for clean mobile scroll and remove connection status pills",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.4-macOS.zip",
+    "size": 34045585,
+    "sha256": "f9f5f0f79eaefc8d430c030f4f3fecc062664ebe77117feca3cf4146d21e78cf",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.4-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "0f2576350d9d504465f4830dd933143aa3812e427f3718e618c59bbc8aaa865f"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.4-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "10a7706f9b8290f91ccad3683e69a68cc9f40c81e0bc745f01769c10e8b58b4e"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.4-macOS.zip.002",
+        "size": 2588305,
+        "sha256": "bade63616979a94cb7228ff33dbfb630b3715128461b08d6645394ad565cd565"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.4.ipa",
+    "size": 7257441,
+    "sha256": "da4dac6783b1f859bca1f2dbb48784d4c5506ba3fc0190f71b8ef94cc587a4e1",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.4.ipa.000",
+        "size": 7257441,
+        "sha256": "da4dac6783b1f859bca1f2dbb48784d4c5506ba3fc0190f71b8ef94cc587a4e1"
+      }
+    ],
+    "build": 25
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.4"
+}
