@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.3",
+  "date": "2026-12-16T06:16:44.827Z",
+  "notes": "- perf(chat): add 0ms optimistic message send, instant session start, and optimistic updates\n- perf(mobile): instant session open via local cache, background warming, and lazy images\n- perf(remote): add windowed/delta sessions.get and on-demand sessions.image RPC\n- fix(remote): bypass system HTTP proxies and classify truncated RPC bodies\n- perf(context): prune old tool result images beyond recent turns to bound LLM context\n- feat(memory): Memory v2 multi-channel recall, journals, governance routines, and telemetry\n- revert(chat): drop the load-error panel added to ChatView, keep the original spinner and toast",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.3-macOS.zip",
+    "size": 34031363,
+    "sha256": "2a891a3f4fed0d1a942b6692f470844e99575c4bbac89d3389f4279b96e80a96",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.3-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "1d507f5ddb30cceef0693b4c01e45b7a4df85e17abf63e7552c70bcb1a06480d"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.3-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "9b69f349841d13096af02d39474153527a9ac876ecd86865bcdb68a575368cd4"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.3-macOS.zip.002",
+        "size": 2574083,
+        "sha256": "a958973fbf1259c6d7598f5ec2d1aafb896169a1f06888bbfad73f893fca4c20"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.3.ipa",
+    "size": 7252502,
+    "sha256": "7925b91084687b1766e608da50d0201bc2ce0814afc8a69f3a61a6a752d25223",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.3.ipa.000",
+        "size": 7252502,
+        "sha256": "7925b91084687b1766e608da50d0201bc2ce0814afc8a69f3a61a6a752d25223"
+      }
+    ],
+    "build": 24
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.3"
+}
