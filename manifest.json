@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.6",
+  "date": "2026-12-16T18:20:30.404Z",
+  "notes": "- fix(markdown): size GFM table columns with fixed proportions for mobile\n- feat(computer): add Cua Driver computer use beta and reorganize Settings\n- fix(ui): make InfoTip hover-only and reorder sidebar session menu",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.6-macOS.zip",
+    "size": 34051472,
+    "sha256": "0d7c1aa0939325de9664efff3a0de6059d8f732c56d1ca357e20543c6c56e11a",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.6-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "20d7367b8582e7fa6bcfaa276a965076392c8f8de330640178d2039af4d10b7b"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.6-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "b629738b18fcf85054fdcd7592fe904b9e218a4e97a4d22059ab11c9878cb2ce"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.6-macOS.zip.002",
+        "size": 2594192,
+        "sha256": "d81215d0990a860578fdf841d64a80cf099908591fa1db2b0a716f84acbbf6ae"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.6.ipa",
+    "size": 7260770,
+    "sha256": "a82efa2c50e1ef87712fdb1fc32788a2a49317618a4c597c1475ca9325c12146",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.6.ipa.000",
+        "size": 7260770,
+        "sha256": "a82efa2c50e1ef87712fdb1fc32788a2a49317618a4c597c1475ca9325c12146"
+      }
+    ],
+    "build": 27
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.6"
+}
