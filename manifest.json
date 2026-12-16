@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.5",
+  "date": "2026-12-16T17:44:06.617Z",
+  "notes": "- feat(chat): add smooth roll-up flip transition for running status labels\n- fix(update): check for updates every 5 minutes and allow restart while sessions wait for input\n- fix(chat): remove -translate-y-px offset on inline spinners so items-center aligns with centred font",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.5-macOS.zip",
+    "size": 34045491,
+    "sha256": "2709e7912a5a1c2d300aa426c7f19b26ecbf3b7fefa2008493234d25db6bb8c7",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.5-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "a5e482532391cb95be0ef39361b8d7526d3d86da0b9a12e00dccd17a81142eda"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.5-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "2fddc67375a4d68c4d41b6fd88ed995fd49d5fbe4dfc47b0cad8a8275a93817a"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.5-macOS.zip.002",
+        "size": 2588211,
+        "sha256": "d3bf0171c8d247538bad4512cda18ee85918175f746dc17acf2ffe0385410567"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.5.ipa",
+    "size": 7257769,
+    "sha256": "757983a5eaedd93e33235a4c3d619c1fa438b230e112a041dfe8a3846c0936cd",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.5.ipa.000",
+        "size": 7257769,
+        "sha256": "757983a5eaedd93e33235a4c3d619c1fa438b230e112a041dfe8a3846c0936cd"
+      }
+    ],
+    "build": 26
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.5"
+}
