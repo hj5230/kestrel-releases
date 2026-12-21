@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.7",
+  "date": "2026-12-21T19:12:25.789Z",
+  "notes": "- feat(composer): default queue send mode, remove placeholder, and add beta next-prompt prediction\n- feat(sessions): sort sidebar by last user prompt and sync unread state across devices\n- feat(memory): recall related past sessions in memory_recall with configurable score thresholds\n- feat(models): add default reasoning effort, disabled-provider fallback, and stay-open model picker\n- feat(mobile): smooth 1:1 touch sheet dragging, bottom-sheet palette, and monochrome switches\n- feat(preview): add zoom lightbox for images/files and fixed-area markdown images with skeletons\n- ci(windows): run tauri build before cargo test so sidecar binary exists\n- ci(windows): invoke tauri CLI via bun run tauri build and run cargo test\n- fix(browser): terminate full Chrome process tree on Windows and await profile cleanup\n- test(windows): await async rm with retries in memory-fixture teardown\n- fix(memory): close vector index SQLite handle in cancelMemoryWork\n- fix(windows): resolve NTFS readdir duplicate-memory-id order, PATHEXT casing, and SQLite teardown locks\n- fix(scripts): handle CRLF and Windows paths in check-size and check-architecture\n- chore(deps): normalize package-lock registry URLs to registry.npmjs.org\n- ci(windows): use bun install instead of npm ci on windows-latest\n- chore: remove leftover log test probe files and gitignore them\n- feat(windows): adapt Kestrel Desktop for Windows and add Windows CI build",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.7-macOS.zip",
+    "size": 34721811,
+    "sha256": "349c498c32477f22856626122cc3bdb6aeee641916dceb88218b623c4a161590",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.7-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "e0f392763eb59f4fd48eb10708cbe3a4fbe04fd2f14f21b8a9e327e6753da02a"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.7-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "651d58489a75bdc84f5d5f9894e237b4b4456a5ce247c719107e40fa77207d03"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.7-macOS.zip.002",
+        "size": 3264531,
+        "sha256": "b0e8376c0f63ba3f9db8d7aa0369ae8e070a185786bf9ab078e5626fff45cae1"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.7.ipa",
+    "size": 7272163,
+    "sha256": "9d1a9bd26acc2a11b48dc7e660061bad368949ce181304e059c1f55224551fc7",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.7.ipa.000",
+        "size": 7272163,
+        "sha256": "9d1a9bd26acc2a11b48dc7e660061bad368949ce181304e059c1f55224551fc7"
+      }
+    ],
+    "build": 28
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.7"
+}
