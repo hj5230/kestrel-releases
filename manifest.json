@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-beta.8",
+  "date": "2026-12-22T03:44:41.610Z",
+  "notes": "- feat(composer): persist post-turn input predictions per session, refine mobile cue UX, and restore empty-state placeholder\n- fix(ui): match reply action icon optical sizes, smooth FlipLabel glide, and align sidebar group headers",
+  "mac": {
+    "name": "Kestrel-0.3.0-beta.8-macOS.zip",
+    "size": 34722950,
+    "sha256": "38fda41d1c5774f0243959a8daae1a80875c0d0c00243e7d8200df3a3897772e",
+    "chunks": [
+      {
+        "path": "mac/Kestrel-0.3.0-beta.8-macOS.zip.000",
+        "size": 15728640,
+        "sha256": "96fe152d9f16f3dd987e8c6484890339b87877bbb7ddbe506d51e9ee5d057751"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.8-macOS.zip.001",
+        "size": 15728640,
+        "sha256": "20341392a96d4d688bab601c2c2c10ea5011daecbcc37d9af170a1a8340f4469"
+      },
+      {
+        "path": "mac/Kestrel-0.3.0-beta.8-macOS.zip.002",
+        "size": 3265670,
+        "sha256": "e76891270fbcb2e59b98543cde4f9c7a5c1b9c575d8452b476793a2483c823f5"
+      }
+    ]
+  },
+  "ios": {
+    "name": "Kestrel-0.3.0-beta.8.ipa",
+    "size": 7272668,
+    "sha256": "e73966ef0a758973bebdc5e7a25ad1b3aee2462fad4e9b073a170f3c140528a3",
+    "chunks": [
+      {
+        "path": "ios/Kestrel-0.3.0-beta.8.ipa.000",
+        "size": 7272668,
+        "sha256": "e73966ef0a758973bebdc5e7a25ad1b3aee2462fad4e9b073a170f3c140528a3"
+      }
+    ],
+    "build": 29
+  },
+  "page": "https://github.com/hj5230/kestrel/releases/tag/v0.3.0-beta.8"
+}
